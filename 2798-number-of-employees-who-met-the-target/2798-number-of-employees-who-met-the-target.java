@@ -1,13 +1,13 @@
 class Solution {
     public int numberOfEmployeesWhoMetTarget(int[] hours, int target) {
-        int metTargetCount = 0;
+        int employees = 0;
 
-        for(int i = 0; i < hours.length; i++){
-            if(hours[i] >= target){
-                metTargetCount++;
+        for(int i: hours){
+            if(i >= target){
+                employees++;
             }
         }
 
-        return metTargetCount++;
+        return employees;
     }
 }
