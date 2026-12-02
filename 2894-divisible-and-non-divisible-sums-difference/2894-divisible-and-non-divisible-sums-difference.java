@@ -3,15 +3,11 @@ class Solution {
         int num1 = 0;
         int num2 = 0;
 
-        int[] nArr = new int[n];
-
-        for(int i = 0; i < nArr.length; i++){
-            nArr[i] = i + 1;
-
-            if(nArr[i] % m != 0){
-                num1 += nArr[i];
+        for(int i = 1; i <= n; i++){
+            if(i % m != 0){
+                num1 += i;
             }else{
-                num2 += nArr[i];
+                num2 += i;
             }
         }
 
