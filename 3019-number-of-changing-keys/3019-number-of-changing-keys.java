@@ -1,16 +1,15 @@
 class Solution {
     public int countKeyChanges(String s) {
-        int counter = 0;
-        char[] characters = s.toLowerCase().toCharArray();
+        int changes = 0;
 
-        for (int i = 0; i < characters.length; i++) {
-            if (i >= 1) {
-                if (characters[i] != characters[i - 1]) {
-                    counter++;
+        for(int i = 0; i < s.length(); i++){
+            if(i + 1 < s.length()){
+                if(s.toLowerCase().charAt(i) != s.toLowerCase().charAt(i+1)){
+                    changes++;
                 }
             }
         }
 
-        return counter;
+        return changes;
     }
 }
