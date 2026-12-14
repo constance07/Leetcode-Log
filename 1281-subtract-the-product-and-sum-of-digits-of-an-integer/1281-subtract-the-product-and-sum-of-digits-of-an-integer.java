@@ -3,15 +3,10 @@ class Solution {
         int product = 1;
         int sum = 0;
 
-        while(true){
-            if(n == 0){
-                break;
-            }
-            
-            sum += n % 10;
+        while(n != 0){
             product *= n % 10;
-
-            n /= 10;
+            sum += n % 10;
+            n /= 10; 
         }
 
         return product - sum;
